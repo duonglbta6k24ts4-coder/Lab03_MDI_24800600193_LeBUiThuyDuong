@@ -1,0 +1,17 @@
+namespace Bài_01_Hệ_thống_quản_lý_sinh_viên___giao_diện_MDI
+{
+    internal static class Program
+    {
+        /// <summary>
+        ///  The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            // To customize application configuration such as set high DPI settings or default font,
+            // see https://aka.ms/applicationconfiguration.
+            ApplicationConfiguration.Initialize();
+            Application.Run(new FormChinh());
+        }
+    }
+}
